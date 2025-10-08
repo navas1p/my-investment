@@ -1,0 +1,15 @@
+{
+  "short_name": "MITE",
+  "name": "MITE Investment",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231e3a8a'/><text x='50' y='60' font-size='48' text-anchor='middle' fill='white' font-family='Segoe UI, Arial'>MI</text></svg>",
+      "sizes": "100x100",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "./investment.html",
+  "display": "standalone",
+  "theme_color": "#1e3a8a",
+  "background_color": "#ffffff"
+}
